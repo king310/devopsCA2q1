@@ -1,0 +1,555 @@
+    1  git push -u origin tag-test
+    2  cd ..
+    3  ls
+    4  cd week2
+    5  git init
+    6  git pull https://github.com/king310/-devopsWeek1-.git main
+    7  cd ~/devops
+    8  rm -rf week2
+    9  mkdir week2
+   10  cd week2
+   11  git init
+   12  git pull https://github.com/king310/-devopsWeek1-.git main
+   13  git fetch --tags
+   14  git checkout -b tag-test ver1
+   15  git fetch --tags
+   16  git checkout -b tag-test ver1
+   17  git fetch --tags
+   18  git tag
+   19  git checkout -b tag-test ver1
+   20  git tag -a ver1 a6cff59 -m "Version 1"
+   21  git tag -a ver2 b6121b2 -m "Version 2"
+   22  git tag -a ver3 b37670b -m "Version 3"
+   23  git log --oneline
+   24  nano hello.py
+   25  git add hello.py
+   26  git commit -m "Version 3 of hello file"
+   27  git tag -a ver3 HEAD -m "Version 3"
+   28  git push origin --tags
+   29  git remote add origin https://github.com/king310/-devopsWeek1-.git
+   30  git push -u origin master
+   31  git push origin --tags
+   32  cd ~/devops
+   33  mkdir week2tag
+   34  cd week2tag
+   35  git init
+   36  git remote add origin https://github.com/king310/-devopsWeek1-.git
+   37  git fetch --tags
+   38  git checkout -b tag-test ver1
+   39  nano hello.py
+   40  git add hello.py
+   41  git commit -m "Updated hello file on tag-test branch"
+   42  git push -u origin tag-test
+   43  git config --global init.defaultBranch main
+   44  git config --global --get init.defaultBranch
+   45  cd ~/devops-week1
+   46  ls
+   47  cd devops
+   48  ls
+   49  cd week1
+   50  clear
+   51  git switch main
+   52  git pull origin main
+   53  git switch -c CR101
+   54  echo "print("This is cr101")" > cr101.py
+   55  cat cr101.py
+   56  git add cr101.py
+   57  git commit -m "Add CR101 file"
+   58  git push -u origin CR101
+   59  date
+   60  git switch main
+   61  git pull origin main
+   62  git switch -c CR102
+   63  echo "print("This is cr102")" > cr102.py
+   64  git add cr102.py
+   65  cat cr102.py
+   66  git commit -m "Add CR102 file"
+   67  git push -u origin CR102
+   68  clear
+   69  git push main
+   70  git switch main
+   71  git pull origin main
+   72  git merge CR102
+   73  git push origin --delete CR102
+   74  ls 
+   75  git branch -a
+   76  ls
+   77  ssh -T git@github.com
+   78  whoami
+   79  date
+   80  mkdir devsopsProj
+   81  cd devsopsProj
+   82  ls
+   83  cat > count1.sh << 'EOF'
+   84  2
+   85  #!/bin/bash
+   86  3
+   87  echo 1
+   88  4
+   89  bash count2.sh
+   90  5
+   91  EOF
+   92  cat > count2.sh
+   93  ls
+   94  rm count2.sh
+   95  ls
+   96  nano count2.sh
+   97  ls
+   98  nano count3.sh
+   99  nano count4.sh
+  100  nano count5.sh
+  101  nano count6.sh
+  102  nano count7.sh
+  103  nano count8.sh
+  104  nano count9.sh
+  105  nano count10.sh
+  106  chmod +x *.sh
+  107  ls
+  108  bash count1.sh
+  109  cat count1.sh
+  110  nano count1.sh
+  111  cat count2.sh
+  112  bash count1.sh
+  113  git init
+  114  git add
+  115  git add .
+  116  git commit -m "Added count1 to count10 scripts"
+  117  git remote add origin https://github.com/king310/devsopsProj.git
+  118  git remote -v
+  119  git branch -M main
+  120  git push -u origin main
+  121  nano count10.sh
+  122  bash count10.sh
+  123  git add count10.sh
+  124  git commit -m "Fix count10 output. Closes #12"
+  125  git push
+  126  ls
+  127  cat ~/.ssh/id_ed25519.pub
+  128  echo "# X00226449 test file" >> README.md
+  129  git init
+  130  git add README.md
+  131  git commit -m "first commit"
+  132  git branch -M main
+  133  git remote add origin https://github.com/pearse1104/X00226449.git
+  134  git push -u origin main
+  135  git --version
+  136  gh --version
+  137  gh auth status
+  138  gh auth login
+  139  git auth login
+  140  gh auth login
+  141  ssh -T
+  142  ssh -T oojo616@gmail.com
+  143  ssh -T git@github.com
+  144  git config --global user.name "Ola"
+  145  gh auth status
+  146  gh api user --jq .id
+  147  git config --global user.email 65307263+king310@users.noreply.github.com"
+  148  git config --global user.email
+  149  git config --global user.name "Ola"
+  150  git config --global user.email "65307263+king310@users.noreply.github.com"
+  151  git config --global user.email
+  152  mkdir ca-toolkit && cd ca-toolkit
+  153  git init
+  154  echo 'echo "hello from ca-toolkit"' > hello.sh
+  155  git status
+  156  git add hello.sh
+  157  git status
+  158  git commit -m "first commit"
+  159  git branch -M main
+  160  git log --oneline
+  161  git remote add origin git@github.com:king310/ca-toolkit.git
+  162  git remote -v
+  163  git push -u origin main
+  164  git remote add origin git@github.com:king310/ca-toolkit.git
+  165  git remote -v
+  166  git push -u origin main
+  167  git status
+  168  git log --oneline
+  169  gh auth status
+  170  cd ca-toolkit
+  171  cd ..
+  172  ssh -T git@github.com
+  173  mkdir ca-toolkit && cd ca-toolkit
+  174  git init
+  175  echo 'echo "hello from ca-toolkit"' > hello.sh
+  176  git status
+  177  git add hello.sh
+  178  git status
+  179  git commit -m "first commit"
+  180  git branch -M main
+  181  git log --oneline
+  182  gh auth status
+  183  git clone https://github.com/pearse1104/CA1-CLOUD.git
+  184  cd CA1-CLOUD
+  185  bash user.sh
+  186  bash user.shj
+  187  cd myID.txt
+  188  bash user.sh
+  189  ls -la
+  190  cd myID.txt
+  191  echo myID.txt
+  192  cat myID.txt
+  193  git push second main
+  194  git push devopsCA1cloud
+  195  # From your local repo
+  196  gcloud config set project PROJECT_ID
+  197  git remote add target   https://source.developers.google.com/p/PROJECT_ID/r/REPO_NAME
+  198  git push target HEAD:main
+  199  gcloud config set devopsCA1cloud
+  200  git push -u devopsCAlcloud
+  201  git clone https://github.com/pearse1104/CA1-CLOUD.git
+  202  cd CA1-CLOUD
+  203  git remote add target https://github.com/king310/devopsCA1cloud.git
+  204  git push target main
+  205  git clone https://github.com/pearse1104/CA1-CLOUD.git
+  206  cd CA1-CLOUD
+  207  git remote add target https://github.com/king310/devopsCA1cloud.git
+  208  git push target main
+  209  git clone --mirror https://github.com/pearse1104/CA1-CLOUD.git
+  210  cd CA1-CLOUD.git
+  211  git push --mirror https://github.com/king310/devopsCA1cloud.git
+  212  git clone https://github.com/<you>/lab11.git
+  213  cd lab11
+  214  mkdir -p .github/workflows
+  215  rm -rf ~/.github
+  216  git clone https://github.com/king310/lab11.git
+  217  cd lab11
+  218  mkdir -p .github/workflows
+  219  git config --global user.name "king310"
+  220  git config --global user.email "oojo616@gmail.com"
+  221  git checkout -b main
+  222  cat > index.html <<'EOF'
+  223  <!DOCTYPE html>
+  224  <html lang="en">
+  225  <head>
+  226    <meta charset="UTF-8">
+  227    <title>Lab 11</title>
+  228  </head>
+  229  <body>
+  230    <h1>Hello from CD lab</h1>
+  231  </body>
+  232  </html>
+  233  EOF
+  234  cat > .github/workflows/cicd.yml <<'EOF'
+  235  name: HTML CI/CD Pipeline
+  236  on:
+  237    push:
+  238      branches: [main]
+  239  permissions:
+  240    contents: read
+  241    pages: write
+  242    id-token: write
+  243  jobs:
+  244    ci-test:
+  245      runs-on: ubuntu-latest
+  246      steps:
+  247        - name: Checkout code
+  248          uses: actions/checkout@v4
+  249        - name: Validate HTML syntax
+  250          uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+  251          with:
+  252            root: .
+  253        - name: Upload site for Pages
+  254          uses: actions/upload-pages-artifact@v3
+  255          with:
+  256            path: .
+  257    cd-deploy:
+  258      needs: ci-test
+  259      runs-on: ubuntu-latest
+  260      environment:
+  261        name: github-pages
+  262        url: ${{ steps.deployment.outputs.page_url }}
+  263      steps:
+  264        - name: Deploy to GitHub Pages
+  265          id: deployment
+  266          uses: actions/deploy-pages@v4
+  267  EOF
+  268  git add .
+  269  git commit -m "cicd v1"
+  270  git push -u origin main
+  271  sed -i 's#</h1>#</p>#' index.html
+  272  cat index.html
+  273  git commit -am "cicd v2"
+  274  git push
+  275  sed -i 's#</p>#</h1>#' index.html
+  276  git commit -am "cicd-v3"
+  277  git push
+  278  sed -i 's#</p>#</h1>#' index.html
+  279  git commit -am "cicd-v3"
+  280  git push
+  281  cat > .github/workflows/cicd.yml <<'EOF'
+  282  name: HTML CI/CD Pipeline
+  283  on:
+  284    push:
+  285      branches: [main]
+  286      paths:
+  287        - '**.html'
+  288  permissions:
+  289    contents: read
+  290    pages: write
+  291    id-token: write
+  292  jobs:
+  293    ci-test:
+  294      runs-on: ubuntu-latest
+  295      steps:
+  296        - name: Checkout code
+  297          uses: actions/checkout@v4
+  298        - name: Validate HTML syntax
+  299          uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+  300          with:
+  301            root: .
+  302        - name: Upload site for Pages
+  303          uses: actions/upload-pages-artifact@v3
+  304          with:
+  305            path: .
+  306    cd-deploy:
+  307      needs: ci-test
+  308      runs-on: ubuntu-latest
+  309      environment:
+  310        name: github-pages
+  311        url: ${{ steps.deployment.outputs.page_url }}
+  312      steps:
+  313        - name: Deploy to GitHub Pages
+  314          id: deployment
+  315          uses: actions/deploy-pages@v4
+  316  EOF
+  317  cat > .github/workflows/bash-ci.yml <<'EOF'
+  318  name: Bash Script CI
+  319  on:
+  320    push:
+  321      branches: [main]
+  322      paths:
+  323        - '**.sh'
+  324  jobs:
+  325    ci-bash:
+  326      runs-on: ubuntu-latest
+  327      steps:
+  328        - name: Checkout code
+  329          uses: actions/checkout@v4
+  330        - name: ShellCheck all .sh files
+  331          run: |
+  332            find . -name '*.sh' -not -path './.git/*' -print0 | xargs -0 shellcheck
+  333  EOF
+  334  git add .
+  335  git commit -m "split workflows"
+  336  git push
+  337  cat > hello.sh <<'EOF'
+  338  if [ $# == 1 ]
+  339  then
+  340  echo hi $1
+  341  else
+  342  echo need name as param
+  343  fi
+  344  EOF
+  345  git add hello.sh
+  346  git commit -m "bash file v1"
+  347  git push
+  348  git config --global credential.helper store
+  349  sed -i 's#Hello from CD lab#Hello from CD lab - updated!#' index.html
+  350  cat index.html
+  351  git commit -am "html change"
+  352  git push
+  353  sed -i 's#Hello from CD lab - updated!#Hello from CD lab - edit both#' index.html
+  354  sed -i '2i echo "running hello script"' hello.sh
+  355  cat index.html
+  356  cat hello.sh
+  357  git commit -am "edit both test"
+  358  git push
+  359  git remote set-url origin https://github.com/king310/Lab11.git
+  360  cat > hello.sh <<'EOF'
+  361  #!/bin/bash
+  362  echo "running hello script"
+  363  if [ $# -eq 1 ]
+  364  then
+  365    echo "hi $1"
+  366  else
+  367    echo "need name as param"
+  368  fi
+  369  EOF
+  370  git commit -am "bash file v2"
+  371  git push
+  372  sed -i 's#edit both#edit both v2#' index.html
+  373  sed -i 's#running hello script#running hello script v2#' hello.sh
+  374  git commit -am "edit both test"
+  375  git push
+  376  gh --version
+  377  git config --global user.name "Ola"
+  378  git config --global user.email "your-github-email"
+  379  sudo apt update && sudo apt install -y gh
+  380  gh auth login
+  381  gh auth status
+  382  mkdir practiceq1 && cd practiceq1
+  383  git init -b main
+  384  <html>
+  385  <head><title>CA</title></head>
+  386  <body><h1>Hello from CD lab</h1></body>
+  387  </html>
+  388  nano index.html
+  389  cat index.html
+  390  nano cicd.yml
+  391  cat cicd.yml
+  392  git add .
+  393  git commit -m "starting files"
+  394  gh repo create practiceq1 --public --source=. --remote=origin --push
+  395  gh api -X POST repos/king310/practiceq1/pages -f build_type=workflow
+  396  gh api repos/king310/practiceq1/pages
+  397  mkdir -p .github/workflows
+  398  git mv cicd.yml .github/workflows/cicd.yml
+  399  ls .github/workflows
+  400  nano .github/workflows/cicd.yml
+  401  cat .github/workflows/cicd.yml
+  402  nano .github/workflows/cicd.yml
+  403  git add .
+  404  git commit -m "Move cicd.yml to workflows and fix errors"
+  405  git push
+  406  echo "" >> index.html
+  407  git commit -am "Blank line to trigger CICD"
+  408  git push
+  409  gh run watch
+  410  grep need .github/workflows/cicd.yml
+  411  gh run list
+  412  whoami > Me.txt
+  413  history > History.txt
+  414  git add Me.txt History.txt
+  415  git commit -m "Add Me.txt and History.txt"
+  416  git push
+  417  whoami > Me.txt
+  418  history > History.txt
+  419  git add Me.txt History.txt && git commit -m "Me+History" && git push
+  420  cd ~
+  421  mkdir practiceq2 && cd practiceq2
+  422  git init -b main
+  423  cd ~
+  424  mkdir practiceq2 && cd practiceq2
+  425  git init -b main
+  426  echo "<h1>Hello</h1>" > index.html
+  427  nano hello.sh
+  428  git add . && git commit -m "starting files"
+  429  cd ~
+  430  git log --oneline -3
+  431  git reset -q
+  432  mkdir -p /tmp/practiceq2 && cd /tmp/practiceq2
+  433  pwd
+  434  git init -b main
+  435  nano hello.sh
+  436  nano bash-ci.yml
+  437  ls
+  438  git add . && git commit -m "starting files"
+  439  echo "<h1>Hello</h1>" > index.html
+  440  git add . && git commit -m "add index.html"
+  441  gh repo create practiceq2 --public --source=. --remote=origin --push
+  442  mkdir -p .github/workflows
+  443  git mv bash-ci.yml .github/workflows/bash-ci.yml
+  444  ls .github/workflows
+  445  nano .github/workflows/bash-ci.yml
+  446  nano hello.sh
+  447  bash -n hello.sh        # syntax errors (missing fi, then, done)
+  448  shellcheck hello.sh     # style errors (shebang, quotes), if installed
+  449  lled
+  450  -bash: shellcheck: command not found
+  451  gh run list
+  452  bash -n hello.sh
+  453  bash hello.sh Ola
+  454  head -1 hello.sh
+  455  clear
+  456  git add .
+  457  git commit -m "Add top of bash-ci.yml and fix hello.sh"
+  458  git push
+  459  gh run list
+  460  echo "" >> index.html
+  461  git commit -am "Edit index.html - CI should not run"
+  462  git push
+  463  gh run list
+  464  it switch -c BASH-CI
+  465  git switch -c BASH-CI
+  466  git branch
+  467  nano .github/workflows/bash-ci.yml
+  468  echo "" >> hello.sh
+  469  git add .
+  470  git commit -m "CI only on BASH-CI branch"
+  471  git push -u origin BASH-CI
+  472  gh run list
+  473  gh pr create --base main --head BASH-CI --title "Merge BASH-CI" --body "merge"
+  474  gh pr merge --merge
+  475  gh run list
+  476  git ls-remote --heads origin
+  477  history
+  478  clear
+  479  git clone https://github.com/pearse1104/devopsCA2q1/.git && cd devopsCA2q1
+  480  ls
+  481  clear
+  482  git clone https://github.com/pearse1104/devopsCA2q1/
+  483  cd devopsCA2q1
+  484  git remote remove origin
+  485  gh repo create devopsCA2q1 --public --source=. --remote=origin --push
+  486  gh api -X POST repos/king310/devopsCA2q1/pages -f build_type=workflow
+  487  mkdir -p .github/workflows
+  488  git mv cicd.yml .github/workflows/cicd.yml
+  489  ls
+  490  git add
+  491  git add .
+  492  git commit -m "fix cicd.yml"
+  493  ls
+  494  git push echo
+  495  git push echo ""
+  496  cat index.html
+  497  cat cicd.yml
+  498  git remote -v
+  499  git push -u origin main
+  500  cat .github/workflows/cicd.yml
+  501  nano cicd.yml
+  502  nano .github/workflows/cicd.yml
+  503  git add .github/workflows/cicd.yml && git commit -m "Fix paths and job dependency in cicd.yml" && git push origin main
+  504  nano .github/workflows/cicd.yml
+  505  cd ~/devopsCA2q1
+  506  cat << 'EOF' > .github/workflows/cicd.yml
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'index.html'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  ci-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Validate HTML syntax
+        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+        with:
+          root: .
+
+  cd-deploy:
+    needs: ci-html
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+EOF
+
+  507  git add .github/workflows/cicd.yml && git commit -m "Fix cicd.yml trigger and job name" && git push origin main
+  508  whoami > Me.txt
+  509  history > history.txt
